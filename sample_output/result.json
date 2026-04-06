@@ -1,0 +1,1827 @@
+{
+    "doc_id": "data1.pdf",
+    "total_time": 6173.34,
+    "results": [
+        {
+            "fields": {
+                "dealer_name": "John Deere",
+                "model_name": "3036EN",
+                "horse_power": 36,
+                "asset_cost": 850000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        475.9699401855469,
+                        10.085976600646973,
+                        558.6118774414062,
+                        82.23733520507812
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        76.07848358154297,
+                        0.0,
+                        117.51246643066406,
+                        34.84579086303711
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 89.7,
+            "page_number": 1
+        },
+        {
+            "fields": {
+                "dealer_name": "TDFC FIRST BANK LTD.",
+                "model_name": "550006",
+                "horse_power": 50,
+                "asset_cost": 550000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        431.95318603515625,
+                        731.146484375,
+                        541.28271484375,
+                        825.497314453125
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        449.9455261230469,
+                        745.8013916015625,
+                        527.3780517578125,
+                        806.1582641601562
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 154.34,
+            "page_number": 2
+        },
+        {
+            "fields": {
+                "dealer_name": "SHREE SAI AUTOMOBILES",
+                "model_name": "Farmtrac Champion 35",
+                "horse_power": 55,
+                "asset_cost": 8301000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        382.81396484375,
+                        628.9063110351562,
+                        486.18511962890625,
+                        723.731689453125
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        409.4725646972656,
+                        649.2743530273438,
+                        459.51611328125,
+                        678.1196899414062
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 86.98,
+            "page_number": 3
+        },
+        {
+            "fields": {
+                "dealer_name": "SHAKTI MOTORS, BETUL",
+                "model_name": "NEW HOLLAND FORD TRACTOR",
+                "horse_power": 495,
+                "asset_cost": 802000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        315.3351135253906,
+                        696.3538208007812,
+                        421.9042053222656,
+                        795.8646850585938
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        337.7886657714844,
+                        714.3460083007812,
+                        405.3573913574219,
+                        761.5491943359375
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 94.01,
+            "page_number": 4
+        },
+        {
+            "fields": {
+                "dealer_name": "Shri Krishna Motors",
+                "model_name": "Sonalika DI 35.01B PS - 39 HP",
+                "horse_power": 39,
+                "asset_cost": 640000,
+                "signature": {
+                    "present": false,
+                    "bbox": []
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 95.69,
+            "page_number": 5
+        },
+        {
+            "fields": {
+                "dealer_name": "STARRAYAN FARMERS PROFESSIONALS",
+                "model_name": "MASSIE-FERGUSON",
+                "horse_power": 60,
+                "asset_cost": 660000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        411.281494140625,
+                        706.1641845703125,
+                        526.5665283203125,
+                        804.5379638671875
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        415.4967041015625,
+                        726.119384765625,
+                        506.00115966796875,
+                        779.8269653320312
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 93.43,
+            "page_number": 6
+        },
+        {
+            "fields": {
+                "dealer_name": "TAFE",
+                "model_name": "B70H",
+                "horse_power": 60,
+                "asset_cost": 660000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        378.82208251953125,
+                        612.6226806640625,
+                        462.6380920410156,
+                        690.78271484375
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        398.4327697753906,
+                        626.85205078125,
+                        463.99334716796875,
+                        677.6434936523438
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 97.42,
+            "page_number": 7
+        },
+        {
+            "fields": {
+                "dealer_name": "ESCORTS",
+                "model_name": "POWERTRAC TRACTOR",
+                "horse_power": 41,
+                "asset_cost": 635000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        413.4815368652344,
+                        724.640869140625,
+                        516.9194946289062,
+                        809.5369262695312
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        434.50958251953125,
+                        730.5386962890625,
+                        588.7142944335938,
+                        792.8497314453125
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 84.4,
+            "page_number": 8
+        },
+        {
+            "fields": {
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        372.60467529296875,
+                        603.6326293945312,
+                        474.5311584472656,
+                        672.7353515625
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        381.3175048828125,
+                        615.5646362304688,
+                        439.8796081542969,
+                        657.8019409179688
+                    ]
+                }
+            },
+            "confidence": 0.0,
+            "processing_time": 101.1,
+            "page_number": 9
+        },
+        {
+            "fields": {
+                "dealer_name": "M.E. Bankar Patil Tractors",
+                "model_name": "POWERTRAC TRACTOR",
+                "horse_power": 47,
+                "asset_cost": 761000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        422.16400146484375,
+                        663.7920532226562,
+                        518.8408203125,
+                        753.6329345703125
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        423.8327331542969,
+                        682.4628295898438,
+                        504.0211486816406,
+                        738.09619140625
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 96.67,
+            "page_number": 10
+        },
+        {
+            "fields": {
+                "dealer_name": "Kubota",
+                "model_name": "PP46I",
+                "horse_power": 88,
+                "asset_cost": 880000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        407.38677978515625,
+                        536.0285034179688,
+                        482.2234802246094,
+                        607.1609497070312
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        424.031005859375,
+                        555.1053466796875,
+                        468.13665771484375,
+                        587.364013671875
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 89.82,
+            "page_number": 11
+        },
+        {
+            "fields": {
+                "dealer_name": "Kubota Escorts Limited",
+                "model_name": "PP46I (50HP)",
+                "horse_power": 50,
+                "asset_cost": 280000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        387.88311767578125,
+                        550.4450073242188,
+                        464.2641906738281,
+                        623.4815673828125
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        399.089599609375,
+                        565.0999145507812,
+                        464.4974060058594,
+                        616.2515869140625
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 101.24,
+            "page_number": 12
+        },
+        {
+            "fields": {
+                "dealer_name": "NATIONAL MOTORS",
+                "model_name": "MF-1035 DI",
+                "horse_power": 70,
+                "asset_cost": 581300,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        497.70928955078125,
+                        659.95068359375,
+                        595.0,
+                        732.3152465820312
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 84.19,
+            "page_number": 13
+        },
+        {
+            "fields": {
+                "dealer_name": "Kubota Escorts Kubota Limited",
+                "model_name": "Digitnac PP 431 (50HP)",
+                "horse_power": 50,
+                "asset_cost": 8000000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        424.0801086425781,
+                        615.3674926757812,
+                        499.350341796875,
+                        689.896484375
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        440.0007019042969,
+                        632.22265625,
+                        482.8177795410156,
+                        667.577392578125
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 111.73,
+            "page_number": 14
+        },
+        {
+            "fields": {
+                "dealer_name": "SUHAS AUTOMOTIVES",
+                "model_name": "Mahindra Diesel Agricultural Tractor 60.5 DI-MI",
+                "horse_power": 60,
+                "asset_cost": 875000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        6.074517726898193,
+                        84.46936798095703,
+                        112.43135070800781,
+                        188.3656005859375
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        443.74957275390625,
+                        631.4545288085938,
+                        561.4125366210938,
+                        706.511474609375
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 115.18,
+            "page_number": 15
+        },
+        {
+            "fields": {
+                "dealer_name": "SUHAS AUTOMOTIVES",
+                "model_name": "Mahindra Diesel Agricultural Tractor 605 DI-M1",
+                "horse_power": 49,
+                "asset_cost": 875000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        0.22558103501796722,
+                        41.790489196777344,
+                        148.960693359375,
+                        150.95419311523438
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        471.5091857910156,
+                        625.7030029296875,
+                        556.1265869140625,
+                        686.2925415039062
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 116.04,
+            "page_number": 16
+        },
+        {
+            "fields": {
+                "dealer_name": "SAI OM TRACTORS",
+                "model_name": "Escorts Farmtrac Super Deluxe Driver Seat, rear bigger Tyres of Twelve Ply.",
+                "horse_power": 1,
+                "asset_cost": 35000,
+                "signature": {
+                    "present": false,
+                    "bbox": []
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 110.22,
+            "page_number": 17
+        },
+        {
+            "fields": {
+                "dealer_name": "NEW HOLLAND",
+                "model_name": "New Holland",
+                "horse_power": 50,
+                "asset_cost": 890000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        415.77093505859375,
+                        699.7570190429688,
+                        508.8741149902344,
+                        792.4166870117188
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 87.83,
+            "page_number": 18
+        },
+        {
+            "fields": {
+                "dealer_name": "Mukati Tractor & Auto Parts",
+                "model_name": "SOLIS Tractor Model Y515.2WD",
+                "horse_power": 48,
+                "asset_cost": 865000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        429.5329284667969,
+                        630.4593505859375,
+                        539.9166870117188,
+                        725.827392578125
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 95.88,
+            "page_number": 19
+        },
+        {
+            "fields": {
+                "dealer_name": "M/S RIDIHI SIDHI MOTORS",
+                "model_name": "ET CHAMPION",
+                "horse_power": 50,
+                "asset_cost": 545000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        63.04292297363281,
+                        125.70346069335938,
+                        179.9258575439453,
+                        195.62330627441406
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 87.82,
+            "page_number": 20
+        },
+        {
+            "fields": {
+                "dealer_name": "PMB MOTORS",
+                "model_name": "DIGI45AC - PP461 16.9(12+3)",
+                "horse_power": 16,
+                "asset_cost": 890000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        472.7799987792969,
+                        668.0757446289062,
+                        570.7669067382812,
+                        769.8224487304688
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 115.78,
+            "page_number": 21
+        },
+        {
+            "fields": {
+                "dealer_name": "SRI GAYATHRI AUTOMOTIVES",
+                "model_name": "551 4WD (49HP)",
+                "horse_power": 49,
+                "asset_cost": 1030000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        22.46578025817871,
+                        79.74237823486328,
+                        147.29727172851562,
+                        157.92555236816406
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        32.14811325073242,
+                        87.89794921875,
+                        146.8728485107422,
+                        143.232421875
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 108.69,
+            "page_number": 22
+        },
+        {
+            "fields": {
+                "dealer_name": "Vipul Tractors",
+                "model_name": "DI - 165 III S510",
+                "horse_power": 165,
+                "asset_cost": 780000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        422.6488037109375,
+                        649.9089965820312,
+                        552.0082397460938,
+                        732.9097900390625
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 100.49,
+            "page_number": 23
+        },
+        {
+            "fields": {
+                "dealer_name": "National Tractor Sales",
+                "model_name": "MF 241 DI - J - MAHASHAKTI",
+                "horse_power": 9000,
+                "asset_cost": 79765,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        468.29931640625,
+                        673.3910522460938,
+                        551.8068237304688,
+                        755.052978515625
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        483.9987487792969,
+                        692.718994140625,
+                        528.5838623046875,
+                        721.7610473632812
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 102.42,
+            "page_number": 24
+        },
+        {
+            "fields": {
+                "dealer_name": "NAGANARAY ENTERPRISES",
+                "model_name": "New Mahindra Self Start Tractor Model.",
+                "horse_power": 144,
+                "asset_cost": 113,
+                "signature": {
+                    "present": false,
+                    "bbox": []
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 90.26,
+            "page_number": 25
+        },
+        {
+            "fields": {
+                "dealer_name": "PARVEZ TRACTORS",
+                "model_name": "Mahindra 575",
+                "horse_power": 37,
+                "asset_cost": 720000,
+                "signature": {
+                    "present": false,
+                    "bbox": []
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 94.43,
+            "page_number": 26
+        },
+        {
+            "fields": {
+                "dealer_name": "KIRAN MOTORS",
+                "model_name": "John Deere Tractor",
+                "horse_power": 75,
+                "asset_cost": 1010000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        459.9214172363281,
+                        672.4515380859375,
+                        508.09197998046875,
+                        728.3231811523438
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 92.03,
+            "page_number": 27
+        },
+        {
+            "fields": {
+                "dealer_name": "Kisan Farm Machinery",
+                "model_name": "Sonalika International Tractor",
+                "horse_power": 90,
+                "asset_cost": 930000,
+                "signature": {
+                    "present": false,
+                    "bbox": []
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 91.62,
+            "page_number": 28
+        },
+        {
+            "fields": {
+                "dealer_name": "Swaraj",
+                "model_name": "744 FE 4X4 N1",
+                "horse_power": 744,
+                "asset_cost": 150000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        271.2803039550781,
+                        160.34632873535156,
+                        331.55078125,
+                        223.53912353515625
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        284.22283935546875,
+                        170.62405395507812,
+                        330.0390930175781,
+                        211.11277770996094
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 96.16,
+            "page_number": 29
+        },
+        {
+            "fields": {
+                "dealer_name": "Shree Ram Iron Industries",
+                "model_name": "Swaraj Tractors Model 744XJ SDH6",
+                "horse_power": 35000,
+                "asset_cost": 11825,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        400.01678466796875,
+                        715.5339965820312,
+                        570.0625610351562,
+                        773.1905517578125
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 107.42,
+            "page_number": 30
+        },
+        {
+            "fields": {
+                "dealer_name": "ISHWAR MOTORS",
+                "model_name": "DILLI TRAC.PP.4R.IEL",
+                "horse_power": 50,
+                "asset_cost": 850000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        434.39312744140625,
+                        616.17626953125,
+                        522.7931518554688,
+                        699.6822509765625
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        130.33396911621094,
+                        468.6021423339844,
+                        193.8988037109375,
+                        510.6313171386719
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 94.9,
+            "page_number": 31
+        },
+        {
+            "fields": {
+                "dealer_name": "MAURYA TRACTORS",
+                "model_name": "Tractor Excort E.T.61.1850HPFT.",
+                "horse_power": 61,
+                "asset_cost": 100000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        424.9299011230469,
+                        659.7119140625,
+                        549.4022827148438,
+                        758.9927978515625
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        371.5544738769531,
+                        680.7730712890625,
+                        533.9434204101562,
+                        726.8561401367188
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 106.69,
+            "page_number": 32
+        },
+        {
+            "fields": {
+                "dealer_name": "NEW HOLLAND",
+                "model_name": "New Holland",
+                "horse_power": 60,
+                "asset_cost": 680000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        421.8746032714844,
+                        698.6394653320312,
+                        517.7518310546875,
+                        788.4918823242188
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        432.72589111328125,
+                        724.2573852539062,
+                        500.33349609375,
+                        766.9400634765625
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 84.45,
+            "page_number": 33
+        },
+        {
+            "fields": {
+                "dealer_name": "RAM SINGH & SONS",
+                "model_name": "SONALIKA DI 60 4WD",
+                "horse_power": 60,
+                "asset_cost": 915000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        355.9298095703125,
+                        676.8388061523438,
+                        479.01416015625,
+                        753.9511108398438
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 93.0,
+            "page_number": 34
+        },
+        {
+            "fields": {
+                "dealer_name": "ASHWAMEGH MOTORS",
+                "model_name": "MF / TAFE Tractor Model 1035 DL",
+                "horse_power": 39,
+                "asset_cost": 684760,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        445.7694396972656,
+                        627.0869140625,
+                        542.8261108398438,
+                        716.5543212890625
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        468.01165771484375,
+                        645.474365234375,
+                        528.2901000976562,
+                        697.8187866210938
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 98.9,
+            "page_number": 35
+        },
+        {
+            "fields": {
+                "dealer_name": "Sri Siddeshwara Motors & Services",
+                "model_name": "B24HIN 24HP",
+                "horse_power": 24,
+                "asset_cost": 630000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        338.4531555175781,
+                        674.2400512695312,
+                        531.8987426757812,
+                        800.16455078125
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 97.06,
+            "page_number": 36
+        },
+        {
+            "fields": {
+                "dealer_name": "Mukundraj Tractors",
+                "model_name": "Swaraj 630 Tractor",
+                "horse_power": 95,
+                "asset_cost": 950000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        446.65875244140625,
+                        670.4583129882812,
+                        549.61083984375,
+                        771.276611328125
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        456.3291320800781,
+                        689.5263061523438,
+                        531.3896484375,
+                        744.3701171875
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 92.36,
+            "page_number": 37
+        },
+        {
+            "fields": {
+                "dealer_name": "KAUSHIK AUTOMOBILES",
+                "model_name": "FT-60 PowesMaxy",
+                "horse_power": 55,
+                "asset_cost": 750000,
+                "signature": {
+                    "present": false,
+                    "bbox": []
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 78.0,
+            "page_number": 38
+        },
+        {
+            "fields": {
+                "dealer_name": "VST Zalar",
+                "model_name": "VZT 900",
+                "horse_power": 45,
+                "asset_cost": 850000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        356.9577331542969,
+                        582.5641479492188,
+                        416.9660949707031,
+                        638.6539306640625
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        359.8257751464844,
+                        584.6820678710938,
+                        413.8436584472656,
+                        627.751708984375
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 62.33,
+            "page_number": 39
+        },
+        {
+            "fields": {
+                "dealer_name": "GK Tractors",
+                "model_name": "Famtrac",
+                "horse_power": 3,
+                "asset_cost": 970000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        402.2015380859375,
+                        634.386962890625,
+                        504.9850769042969,
+                        737.1754760742188
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 57.72,
+            "page_number": 40
+        },
+        {
+            "fields": {
+                "dealer_name": "GK Tractors",
+                "model_name": "F7.45.PGW",
+                "horse_power": 50,
+                "asset_cost": 970000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        424.8822937011719,
+                        668.5011596679688,
+                        538.6959838867188,
+                        755.3859252929688
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 62.53,
+            "page_number": 41
+        },
+        {
+            "fields": {
+                "dealer_name": "RAMADHUNA TRACTORS",
+                "model_name": "575-744",
+                "horse_power": 74,
+                "asset_cost": 173646,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        61.46270751953125,
+                        76.46807861328125,
+                        130.55892944335938,
+                        149.1021270751953
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 67.16,
+            "page_number": 42
+        },
+        {
+            "fields": {
+                "dealer_name": "M. Banakar Patil Tractors",
+                "model_name": "POWERTRAC TRACTOR",
+                "horse_power": 47,
+                "asset_cost": 765000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        438.8463134765625,
+                        725.8502197265625,
+                        534.6775512695312,
+                        820.4730834960938
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        459.7605285644531,
+                        729.9829711914062,
+                        534.602294921875,
+                        803.8057250976562
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 67.32,
+            "page_number": 43
+        },
+        {
+            "fields": {
+                "dealer_name": "SINGH FARMING SOLUTIONS",
+                "model_name": "5405 4WD AC CABIN",
+                "horse_power": 63,
+                "asset_cost": 1900000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        33.264549255371094,
+                        104.78363037109375,
+                        95.767822265625,
+                        164.7938995361328
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 71.75,
+            "page_number": 44
+        },
+        {
+            "fields": {
+                "dealer_name": "M/S. SHRI RAM AGENCY",
+                "model_name": "FT 264WD-26HP",
+                "horse_power": 26,
+                "asset_cost": 650000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        35.485904693603516,
+                        62.52777862548828,
+                        108.4232177734375,
+                        147.90208435058594
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        399.6556396484375,
+                        684.1903076171875,
+                        522.3387451171875,
+                        761.179443359375
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 70.77,
+            "page_number": 45
+        },
+        {
+            "fields": {
+                "dealer_name": "VIRAJA AGRONOTEK",
+                "model_name": "598J",
+                "horse_power": 96,
+                "asset_cost": 880000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        386.257568359375,
+                        684.5126953125,
+                        499.45111083984375,
+                        771.0535888671875
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 64.94,
+            "page_number": 46
+        },
+        {
+            "fields": {
+                "dealer_name": "TAFE",
+                "model_name": "MF 246 4WD",
+                "horse_power": 4,
+                "asset_cost": 980792,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        191.6416473388672,
+                        480.3179931640625,
+                        272.4402160644531,
+                        548.5942993164062
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        273.8233337402344,
+                        85.55939483642578,
+                        309.8607482910156,
+                        108.16153717041016
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 60.3,
+            "page_number": 47
+        },
+        {
+            "fields": {
+                "dealer_name": "The Odisha Agro Industries Corporation Ltd.",
+                "model_name": "TAFE Mf.34b YWD Model Tractor [46 Hp]",
+                "horse_power": 46,
+                "asset_cost": 980798,
+                "signature": {
+                    "present": false,
+                    "bbox": []
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 78.54,
+            "page_number": 48
+        },
+        {
+            "fields": {
+                "dealer_name": "JAY RANCHHOD TRACTOR",
+                "model_name": "string",
+                "horse_power": 41,
+                "asset_cost": 797000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        399.5561828613281,
+                        542.7328491210938,
+                        464.4791259765625,
+                        605.1370239257812
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        263.49273681640625,
+                        516.52197265625,
+                        299.82452392578125,
+                        541.0902099609375
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 61.55,
+            "page_number": 49
+        },
+        {
+            "fields": {
+                "dealer_name": "Sri Rajalakshmi Agency",
+                "model_name": "S.A.R.S.",
+                "horse_power": 60,
+                "asset_cost": 840000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        436.175537109375,
+                        706.5103149414062,
+                        549.36767578125,
+                        829.6516723632812
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        437.1563415527344,
+                        748.1860961914062,
+                        560.1478271484375,
+                        806.1494140625
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 63.71,
+            "page_number": 50
+        },
+        {
+            "fields": {
+                "dealer_name": "Sri Rajalakshmi Agency",
+                "model_name": "SONALIKA TRACTORS",
+                "horse_power": 88,
+                "asset_cost": 880000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        408.577392578125,
+                        676.8677368164062,
+                        557.2117309570312,
+                        829.4487915039062
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        414.90087890625,
+                        755.16259765625,
+                        524.3489379882812,
+                        807.85009765625
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 67.02,
+            "page_number": 51
+        },
+        {
+            "fields": {
+                "dealer_name": "AK.. TRACTORS",
+                "model_name": "21HP",
+                "horse_power": 21,
+                "asset_cost": 633000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        458.9621276855469,
+                        74.27446746826172,
+                        562.2770385742188,
+                        133.1863555908203
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        482.4114685058594,
+                        729.5250244140625,
+                        578.5057983398438,
+                        781.8002319335938
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 59.28,
+            "page_number": 52
+        },
+        {
+            "fields": {
+                "dealer_name": "KIRAN MOTORS",
+                "model_name": "Mahindra 575",
+                "horse_power": 50,
+                "asset_cost": 70000,
+                "signature": {
+                    "present": false,
+                    "bbox": []
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 62.51,
+            "page_number": 53
+        },
+        {
+            "fields": {
+                "dealer_name": "SONALIKA INTERNATIONAL",
+                "model_name": "DT 55 III",
+                "horse_power": 55,
+                "asset_cost": 790000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        439.6502685546875,
+                        633.0853881835938,
+                        552.408203125,
+                        746.5623779296875
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 61.3,
+            "page_number": 54
+        },
+        {
+            "fields": {
+                "dealer_name": "HANUMAT TRACTORS",
+                "model_name": "John Deere",
+                "horse_power": 850000,
+                "asset_cost": 850000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        53.05625534057617,
+                        98.34486389160156,
+                        107.44635772705078,
+                        145.42294311523438
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        51.8800163269043,
+                        103.64602661132812,
+                        103.87236022949219,
+                        139.08909606933594
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 65.64,
+            "page_number": 55
+        },
+        {
+            "fields": {
+                "dealer_name": "SUHAS AUTOMOTIVES",
+                "model_name": "Mahindra Diesel Agricultural Tractor 305.1J/VO",
+                "horse_power": 22,
+                "asset_cost": 555000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        228.87867736816406,
+                        369.6965026855469,
+                        283.3805847167969,
+                        480.6685791015625
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 74.7,
+            "page_number": 56
+        },
+        {
+            "fields": {
+                "dealer_name": "VIPIN MOTORS",
+                "model_name": "DIGITRACK-PP/3.J",
+                "horse_power": 50,
+                "asset_cost": 950000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        402.8131103515625,
+                        636.2506103515625,
+                        530.7911987304688,
+                        751.2454223632812
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 64.55,
+            "page_number": 57
+        },
+        {
+            "fields": {
+                "dealer_name": "VIPIN MOTORS",
+                "model_name": "DIGITRAS-PP13T",
+                "horse_power": 50,
+                "asset_cost": 950000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        421.9128723144531,
+                        656.9761352539062,
+                        536.0786743164062,
+                        762.69140625
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        438.05810546875,
+                        686.1630249023438,
+                        508.3459167480469,
+                        737.341064453125
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 64.43,
+            "page_number": 58
+        },
+        {
+            "fields": {
+                "dealer_name": "SONALIKA LEADING AGRI EVOLUTION",
+                "model_name": "POWERPLUS 01B",
+                "horse_power": 55,
+                "asset_cost": 930000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        408.2738037109375,
+                        658.7880859375,
+                        499.216064453125,
+                        743.329833984375
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        412.546630859375,
+                        664.726806640625,
+                        505.1564636230469,
+                        720.5904541015625
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 95.15,
+            "page_number": 59
+        },
+        {
+            "fields": {
+                "dealer_name": "SHRI MURALIDHAR MOTORS",
+                "model_name": "MASSEY Tractor Model.M.F.3R50 POWER UP",
+                "horse_power": 50,
+                "asset_cost": 700000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        444.9382019042969,
+                        619.996337890625,
+                        543.1879272460938,
+                        712.1223754882812
+                    ]
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 88.46,
+            "page_number": 60
+        },
+        {
+            "fields": {
+                "dealer_name": "Kuhota Escorts Kubota Limited",
+                "model_name": "30FC Firstt",
+                "horse_power": 30,
+                "asset_cost": 630000,
+                "signature": {
+                    "present": false,
+                    "bbox": []
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 74.27,
+            "page_number": 61
+        },
+        {
+            "fields": {
+                "dealer_name": "PMB MOTORS",
+                "model_name": "Digit89C PPYBTI 14.9 (12+3)",
+                "horse_power": 47,
+                "asset_cost": 790000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        437.8104553222656,
+                        678.2534790039062,
+                        537.4309692382812,
+                        773.4305419921875
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        443.4991455078125,
+                        693.5661010742188,
+                        528.2881469726562,
+                        745.715576171875
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 86.64,
+            "page_number": 62
+        },
+        {
+            "fields": {
+                "dealer_name": "Nagaur Motors & Tractors",
+                "model_name": "Massey-Ferguson 1035 DI Tractor with Flat top Fenders",
+                "horse_power": 324,
+                "asset_cost": 567300,
+                "signature": {
+                    "present": false,
+                    "bbox": []
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 90.29,
+            "page_number": 63
+        },
+        {
+            "fields": {
+                "dealer_name": "M/S RAJ TRACTORS",
+                "model_name": "NH 3630TX.Plus.",
+                "horse_power": 55,
+                "asset_cost": 998000,
+                "signature": {
+                    "present": false,
+                    "bbox": []
+                },
+                "stamp": {
+                    "present": false,
+                    "bbox": []
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 78.62,
+            "page_number": 64
+        },
+        {
+            "fields": {
+                "dealer_name": "M/S RAJ TRACTORS",
+                "model_name": "Mr 365a.Tx Plus (4WD)",
+                "horse_power": 55,
+                "asset_cost": 998000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        213.78659057617188,
+                        674.96142578125,
+                        314.01739501953125,
+                        766.2968139648438
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        228.90032958984375,
+                        707.7273559570312,
+                        309.17657470703125,
+                        756.6025390625
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 85.29,
+            "page_number": 65
+        },
+        {
+            "fields": {
+                "dealer_name": "NATIONAL TRACTOR SALES",
+                "model_name": "MF 241 DI - J - MAHASHAKTI",
+                "horse_power": 9000,
+                "asset_cost": 159200,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        465.45367431640625,
+                        693.3033447265625,
+                        551.9253540039062,
+                        772.0411987304688
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        467.1667785644531,
+                        698.4475708007812,
+                        549.67919921875,
+                        759.7842407226562
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 96.38,
+            "page_number": 66
+        },
+        {
+            "fields": {
+                "dealer_name": "Sathyanaarayan Tractions",
+                "model_name": "485 SiW60",
+                "horse_power": 49,
+                "asset_cost": 7150000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        25.035600662231445,
+                        83.07003021240234,
+                        114.76219177246094,
+                        137.76541137695312
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        478.43896484375,
+                        700.0794677734375,
+                        564.3585205078125,
+                        773.0147705078125
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 107.19,
+            "page_number": 67
+        },
+        {
+            "fields": {
+                "dealer_name": "SRI GURU MOTORS",
+                "model_name": "MAHINDRA 225 JIVO-2WD",
+                "horse_power": 20,
+                "asset_cost": 550000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        407.6983947753906,
+                        722.7039184570312,
+                        525.8688354492188,
+                        828.0836791992188
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        431.373779296875,
+                        747.2220458984375,
+                        497.77679443359375,
+                        795.7059936523438
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 76.26,
+            "page_number": 68
+        },
+        {
+            "fields": {
+                "dealer_name": "M/s. JAI DURGA TRACTORS",
+                "model_name": "DJ-4D2",
+                "horse_power": 50,
+                "asset_cost": 500000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        392.6167907714844,
+                        690.0072631835938,
+                        506.5290222167969,
+                        794.41064453125
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        417.2912292480469,
+                        711.5346069335938,
+                        487.6561279296875,
+                        763.0177612304688
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 95.29,
+            "page_number": 69
+        },
+        {
+            "fields": {
+                "dealer_name": "M/s. JAI DURGA TRACTORS",
+                "model_name": "DD-142",
+                "horse_power": 50,
+                "asset_cost": 500000,
+                "signature": {
+                    "present": true,
+                    "bbox": [
+                        392.6170349121094,
+                        690.0093994140625,
+                        506.5289306640625,
+                        794.4110717773438
+                    ]
+                },
+                "stamp": {
+                    "present": true,
+                    "bbox": [
+                        417.2918701171875,
+                        711.5364990234375,
+                        487.6571044921875,
+                        763.0177612304688
+                    ]
+                }
+            },
+            "confidence": 1.0,
+            "processing_time": 68.79,
+            "page_number": 70
+        }
+    ]
+}
